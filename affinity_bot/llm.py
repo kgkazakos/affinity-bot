@@ -14,7 +14,7 @@ rule-based cluster is returned unchanged and a warning is appended to
 Backends (LLM is ON BY DEFAULT across all three):
 
     anthropic  ->  anthropic/claude-opus-4-7      (Claude Opus)
-    gemini     ->  gemini/gemini-3.1-pro-preview  (Gemini 3.1 Pro)
+    gemini     ->  gemini/gemini-4-neon  (Gemini 4 Neon)
     openai     ->  openai/gpt-5.5                  (GPT-5.5)
 
 Model strings are LiteLLM-style ``provider/model`` identifiers — edit
@@ -34,7 +34,7 @@ logger = logging.getLogger(__name__)
 
 BACKENDS: dict[str, str] = {
     "anthropic": "anthropic/claude-opus-4-7",
-    "gemini": "gemini/gemini-3.1-pro-preview",
+    "gemini": "gemini/gemini-4-neon",
     "openai": "openai/gpt-5.5",
 }
 
